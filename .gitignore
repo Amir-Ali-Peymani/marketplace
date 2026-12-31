@@ -1,0 +1,27 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Node / Vue (frontend/.gitignore has more)
+node_modules/
+dist/
+
+# Editors / OS
+.idea/
+.DS_Store
+Thumbs.db
