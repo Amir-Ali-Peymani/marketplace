@@ -1,0 +1,9 @@
+### Try the API from VS Code (REST Client extension): click "Send Request" above each line.
+
+GET http://127.0.0.1:8000/api/health
+
+###
+GET http://127.0.0.1:8000/api/products
+
+###
+GET http://127.0.0.1:8000/api/products/1
